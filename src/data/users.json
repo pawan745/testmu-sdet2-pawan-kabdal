@@ -1,0 +1,30 @@
+{
+  "knownUserIds": [1, 2, 3, 4, 5],
+  "nonExistentUserIds": [9999, 10000, 99999],
+  "newPosts": [
+    {
+      "userId": 1,
+      "title": "Test post from SDET suite",
+      "body": "Created by automation. Should round-trip cleanly through POST."
+    },
+    {
+      "userId": 2,
+      "title": "Schema-validated post",
+      "body": "This one tests AJV validation against the createdPost schema."
+    },
+    {
+      "userId": 3,
+      "title": "Third parametrised post",
+      "body": "Proves the data-driven loop works for at least three iterations."
+    }
+  ],
+  "updatePost": {
+    "userId": 1,
+    "id": 1,
+    "title": "Fully updated title",
+    "body": "Fully updated body via PUT"
+  },
+  "patchPost": {
+    "title": "Only the title changed via PATCH"
+  }
+}
